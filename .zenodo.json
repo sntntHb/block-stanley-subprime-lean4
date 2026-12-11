@@ -1,0 +1,16 @@
+{
+  "title": "Subprime Re-Orderability of Organized Block Stanley Decompositions (Murdock & Murdock 2019, Section 11) in Lean 4",
+  "description": "Standalone pure Lean 4 (v4.36.0, Init-only, zero external imports, zero custom axioms) complete resolution of the Section 11 subprimeness open problems in James Murdock and Theodore Murdock, Block Stanley Decompositions II. Greedy Algorithms, Applications, and Open Problems (Bulletin of the Iranian Mathematical Society 45, 2019, pp. 127–172; FORM-20628).",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Takeyama, Keito"
+    }
+  ],
+  "keywords": [
+    "Lean 4",
+    "formal verification",
+    "mathematics"
+  ]
+}

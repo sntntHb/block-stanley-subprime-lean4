@@ -3,6 +3,7 @@
 [![Lean 4](https://img.shields.io/badge/Lean-4.36.0_(Init--only)-blue)](https://lean-lang.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 [![unsolved-science PR](https://img.shields.io/badge/unsolved--science-PR_%234839-purple)](https://github.com/Okidoki9903/unsolved-science/pull/4839)
+[![Verify Lean 4](https://github.com/sntntHb/block-stanley-subprime-lean4/actions/workflows/verify.yml/badge.svg)](https://github.com/sntntHb/block-stanley-subprime-lean4/actions/workflows/verify.yml)
 
 Standalone pure Lean 4 (`v4.36.0`, `Init`-only, zero external imports, zero custom axioms) complete resolution of the **Section 11 subprimeness open problems** in James Murdock and Theodore Murdock, *Block Stanley Decompositions II. Greedy Algorithms, Applications, and Open Problems* (*Bulletin of the Iranian Mathematical Society* 45, 2019, pp. 127–172; `FORM-20628`).
 
